@@ -1,0 +1,11 @@
+Model Information:
+* title:	HK P30L (Reupload)
+* source:	https://sketchfab.com/3d-models/hk-p30l-reupload-7ac2e65be69649bc81c31b873790d460
+* author:	Guy in a Poncho (https://sketchfab.com/ponchoguy)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "HK P30L (Reupload)" (https://sketchfab.com/3d-models/hk-p30l-reupload-7ac2e65be69649bc81c31b873790d460) by Guy in a Poncho (https://sketchfab.com/ponchoguy) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
